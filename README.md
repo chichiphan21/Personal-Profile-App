@@ -1,5 +1,10 @@
 # Personal Profile App
-Phan Thi Chi - 22GIT. cdd
+Phan Thi Chi - 22GIT.
+
+
+Uploading in4.mov…
+
+
 A Flutter application showcasing personal information, skills, and social links with responsive layout and dark mode support.
 
 ## Features
